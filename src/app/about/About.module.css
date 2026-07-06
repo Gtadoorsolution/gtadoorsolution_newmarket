@@ -1,0 +1,72 @@
+.head {
+  padding-top: clamp(32px, 5vw, 56px);
+  max-width: 75ch;
+}
+.crumbs {
+  display: flex;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.crumbs a:hover {
+  color: var(--brand-dark);
+}
+.lead {
+  font-size: 1.15rem;
+  margin-top: 14px;
+  color: var(--ink-2);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
+  align-items: start;
+}
+.prose h2 {
+  margin-top: 28px;
+  margin-bottom: 10px;
+}
+.prose h2:first-child {
+  margin-top: 0;
+}
+.prose p {
+  font-size: 1.05rem;
+}
+
+.values {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: sticky;
+  top: calc(var(--header-h) + 16px);
+}
+.valueCard {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  background: var(--bg);
+}
+.valueCard h3 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+  color: var(--brand-dark);
+}
+.valueCard p {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+.callBtn {
+  width: 100%;
+}
+
+@media (max-width: 860px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+  .values {
+    position: static;
+  }
+}

@@ -1,0 +1,89 @@
+.footer {
+  background: var(--ink);
+  color: #cdd2da;
+  margin-top: 64px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 36px;
+  padding-block: 48px;
+}
+
+.brandCol .logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.logoMark {
+  color: var(--brand);
+}
+
+.nap {
+  color: #aab1bd;
+  margin-bottom: 16px;
+  max-width: 32ch;
+}
+
+.address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contactLine {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.contactLine:hover {
+  color: var(--brand);
+}
+.hours {
+  color: #aab1bd;
+  font-size: 0.92rem;
+}
+
+.colTitle {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 14px;
+}
+.col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.col a {
+  color: #cdd2da;
+  font-size: 0.95rem;
+}
+.col a:hover {
+  color: var(--brand);
+}
+
+.bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: 18px;
+  font-size: 0.88rem;
+}
+/* Explicit color so the global `p` rule can't override it on the dark footer */
+.bottom p {
+  color: #9aa1ac;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 540px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,17 +1,42 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand */
+  --brand: #c8872e;
+  --brand-dark: #946012;
+  --brand-tint: #faf3e7;
+
+  /* Ink / text */
+  --ink: #14181f;
+  --ink-2: #3a4150;
+  --muted: #6b7280;
+
+  /* Surfaces */
+  --bg: #ffffff;
+  --bg-alt: #f6f7f9;
+  --line: #e5e7eb;
+
+  /* Action colors */
+  --emergency: #c5331f;
+  --emergency-dark: #a82a18;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1da851;
+
+  /* Layout */
+  --container: 1180px;
+  --radius: 10px;
+  --header-h: 72px;
+  --shadow-sm: 0 1px 3px rgba(20, 24, 31, 0.08);
+  --shadow-md: 0 6px 20px rgba(20, 24, 31, 0.12);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 html {
   height: 100%;
+  scroll-behavior: smooth;
 }
 
 html,
@@ -24,17 +49,24 @@ body {
   min-height: 100%;
   display: flex;
   flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+main {
+  flex: 1;
+}
+
+/* Leave room for the mobile sticky call bar */
+@media (max-width: 900px) {
+  body {
+    padding-bottom: 68px;
+  }
 }
 
 a {
@@ -42,8 +74,94 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+  color: var(--ink);
+  font-weight: 800;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+}
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+h3 {
+  font-size: clamp(1.2rem, 2vw, 1.4rem);
+}
+
+p {
+  color: var(--ink-2);
+}
+
+/* Accessible focus ring for keyboard users */
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---- Layout helpers ---- */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+/* ---- Buttons (44px+ tap targets) ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background 0.15s ease, transform 0.05s ease, border-color 0.15s ease;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+.btn-call {
+  background: var(--emergency);
+  color: #fff;
+}
+.btn-call:hover {
+  background: var(--emergency-dark);
+}
+.btn-wa {
+  background: var(--whatsapp);
+  color: #0b3d20; /* dark text for WCAG AA contrast on bright green */
+}
+.btn-wa:hover {
+  background: #3bd977;
+}
+.btn-brand {
+  background: var(--brand);
+  color: var(--ink); /* dark text for WCAG AA contrast on gold */
+}
+.btn-brand:hover {
+  background: #d39a4a;
+}
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.btn-outline:hover {
+  border-color: var(--brand);
+  color: var(--brand-dark);
 }

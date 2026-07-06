@@ -1,0 +1,35 @@
+.head {
+  padding-top: clamp(32px, 5vw, 56px);
+  max-width: 70ch;
+}
+.crumbs {
+  display: flex;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.crumbs a:hover {
+  color: var(--brand-dark);
+}
+.lead {
+  font-size: 1.1rem;
+  margin-top: 12px;
+}
+.lead a {
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.groups {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 900px;
+}
+.groupTitle {
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--brand-tint);
+}

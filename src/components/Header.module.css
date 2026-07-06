@@ -1,0 +1,166 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: var(--header-h);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.logoMark {
+  color: var(--brand);
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+.logoText {
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+
+/* Desktop nav */
+.navDesktop {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-left: auto;
+}
+.navLink {
+  color: var(--ink-2);
+  font-weight: 600;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+}
+.navLink:hover {
+  color: var(--brand-dark);
+  border-bottom-color: var(--brand);
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.waBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  background: var(--whatsapp);
+  color: #fff;
+}
+.waBtn:hover {
+  background: var(--whatsapp-dark);
+}
+
+.callBtn {
+  flex-direction: column;
+  line-height: 1.1;
+  padding: 8px 18px;
+  gap: 0;
+}
+.callText {
+  font-size: 0.72rem;
+  font-weight: 600;
+  opacity: 0.9;
+}
+.callNum {
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+/* Burger */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.bar,
+.barTop,
+.barBottom,
+.barHidden {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin-inline: auto;
+  background: var(--ink);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.barTop {
+  transform: translateY(7px) rotate(45deg);
+}
+.barBottom {
+  transform: translateY(-7px) rotate(-45deg);
+}
+.barHidden {
+  opacity: 0;
+}
+
+/* Mobile menu */
+.mobileMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 20px 18px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.mobileLink {
+  padding: 12px 8px;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+.mobileCall {
+  margin-top: 12px;
+}
+
+/* The call button shows full number on desktop; icon + label collapses on mobile */
+@media (max-width: 900px) {
+  .navDesktop {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+  .callText {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .logoText {
+    display: none;
+  }
+  .callNum {
+    display: none;
+  }
+  .callBtn {
+    padding: 10px 14px;
+  }
+}

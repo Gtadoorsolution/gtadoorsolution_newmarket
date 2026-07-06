@@ -1,0 +1,121 @@
+.hero {
+  background: linear-gradient(180deg, var(--brand-tint) 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--line);
+  padding-block: clamp(28px, 5vw, 56px);
+}
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.crumbs a:hover {
+  color: var(--brand-dark);
+}
+.h1 {
+  max-width: 24ch;
+}
+.intro {
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  color: var(--ink-2);
+  max-width: 65ch;
+  margin-top: 14px;
+}
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  list-style: none;
+  margin-top: 22px;
+  font-weight: 600;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.body {
+  padding-block: clamp(36px, 6vw, 56px);
+  max-width: 900px;
+}
+.leadWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1200 / 630;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 32px;
+  background: var(--bg-alt);
+}
+.leadImage {
+  object-fit: cover;
+}
+.prose section {
+  margin-bottom: 32px;
+}
+.prose h2 {
+  margin-bottom: 12px;
+}
+.prose p {
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+}
+
+.servicesBlock {
+  margin-block: 40px;
+}
+.servicesBlock h2 {
+  margin-bottom: 18px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.faq {
+  margin-block: 40px;
+}
+.faq h2 {
+  margin-bottom: 18px;
+}
+
+.nearby {
+  padding-block: clamp(40px, 6vw, 64px);
+}
+.nearby h2 {
+  margin-bottom: 18px;
+  text-align: center;
+}
+.nearbyGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.chip {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--bg);
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.chip:hover {
+  border-color: var(--brand);
+  color: var(--brand-dark);
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

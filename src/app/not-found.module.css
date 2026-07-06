@@ -1,0 +1,22 @@
+.wrap {
+  text-align: center;
+  padding-block: clamp(56px, 10vw, 120px);
+  max-width: 60ch;
+}
+.code {
+  font-size: clamp(3rem, 10vw, 5rem);
+  font-weight: 800;
+  color: var(--brand);
+  line-height: 1;
+}
+.lead {
+  font-size: 1.1rem;
+  margin-top: 12px;
+}
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 28px;
+}

@@ -1,0 +1,26 @@
+.band {
+  background: linear-gradient(135deg, var(--ink) 0%, #20262f 100%);
+  color: #fff;
+  border-radius: var(--radius);
+}
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 36px;
+  flex-wrap: wrap;
+}
+.heading {
+  color: #fff;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+}
+.sub {
+  color: #c9cfd8;
+  margin-top: 6px;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
