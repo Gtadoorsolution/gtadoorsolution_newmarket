@@ -6,9 +6,9 @@ export const business = {
   legalName: "GTA Door Solutions",
 
   // --- Contact ---
-  phone: "+1XXXXXXXXXX",                 // TODO: real number in E.164, e.g. +14375550123
-  phoneDisplay: "(XXX) XXX-XXXX",        // TODO: human-readable
-  whatsapp: "1XXXXXXXXXX",               // TODO: digits only for wa.me link
+  phone: "+14375007049",                 // E.164 for tel: links
+  phoneDisplay: "(437) 500-7049",        // human-readable
+  whatsapp: "14375007049",               // digits only for wa.me link
   email: "info@example.com",             // TODO: branded email (currently gmail — replace)
 
   // --- Web ---
